@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms arcana_reentrancy_blocked
+#print axioms arcana_underpaid_rejected
+#print axioms arcana_zero_owner_rejected
+#print axioms arcana_mint_preserves_cap
+#print axioms arcana_mint_conserves_supply_diff
+end LeanVerify
